@@ -148,9 +148,7 @@ const Footer = () => {
               </a>
               <Tooltip
                 content="By using this job portal you agree to use it lawfully, to provide accurate information in your profile and applications, and not to post misleading or unlawful content."
-              <Tooltip
-                content="We store your account details, applications and saved jobs in your browser's local storage. We do not share your personal information with third parties."
-              >
+             >
                 <button
                   type="button"
                   className="group relative hover:text-white transition-colors duration-300 focus:outline-none focus-visible:text-white"
@@ -159,14 +157,11 @@ const Footer = () => {
                   <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 -inset-2"></div>
                 </button>
               </Tooltip>
-                  <span className="relative z-10">Privacy Policy</span>
-                  <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 -inset-2"></div>
-                </button>
-              </Tooltip>
-              <a className="group relative hover:text-white transition-colors duration-300">
+                 
+              {/* <a className="group relative hover:text-white transition-colors duration-300">
                 <span className="relative z-10">Terms of Service</span>
                 <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
-              </a>
+              </a> */}
               <Tooltip
                 content="We use your browser's local storage to keep you signed in and to remember your saved jobs, applications and theme."
               >
